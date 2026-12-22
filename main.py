@@ -11,10 +11,13 @@ def excuse() -> str:
     return setup + punchline
 
 
+def write_line(path: str) -> None:
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(excuse() + "\n")
+
 def main() -> int:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(excuse() + "\n")
+    write_line(os.path.join(out_dir, "entry.txt"))
     return 0
 
 
