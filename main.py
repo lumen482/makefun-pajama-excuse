@@ -5,7 +5,9 @@ import sys
 
 OUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
 
-LINE = "I got dressed at 7 a.m. - jeans, shoes, the works - but my boss turned out to be a Zoom filter, so by noon I was back in pajamas, negotiating a raise."
+# The excuse, in two parts, so the punchline lands last.
+SETUP = "I got dressed at 7 a.m. - jeans, shoes, the works - but my boss turned out to be a Zoom filter,"
+LINE = SETUP + " so by noon I was back in pajamas, negotiating a raise."
 
 
 def main() -> int:
